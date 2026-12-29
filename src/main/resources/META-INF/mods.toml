@@ -1,7 +1,7 @@
 modLoader="javafml"
 loaderVersion="${loader_version_range}"
 license="${mod_license}"
-issueTrackerURL="https://github.com/camacraft/judgemod/issues"
+issueTrackerURL="https://github.com/Camawama/Judge/issues"
 
 [[mods]]
 modId="${mod_id}"

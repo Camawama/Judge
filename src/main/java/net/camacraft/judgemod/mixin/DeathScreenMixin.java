@@ -17,7 +17,7 @@ public class DeathScreenMixin {
 
     @Shadow private Component causeOfDeath;
 
-    @ModifyArg(method = "render", at = @At(value = "INVOKE", target = "Lnet/minecraft/client/gui/GuiGraphics;drawCenteredString(Lnet/minecraft/client/gui/Font;Lnet/minecraft/network/chat/Component;III)V"), index = 1)
+    @ModifyArg(method = "render", at = @At(value = "INVOKE", target = "Lnet/minecraft/client/gui/GuiGraphics;drawCenteredString(Lnet/minecraft/client/gui/Font;Lnet/minecraft/network/chat/Component;III)V"))
     private Component judgemod$hideVanillaScore(Component text) {
         // Match the vanilla score line by its translation key, not its rendered
         // English text, so this works in every locale.
